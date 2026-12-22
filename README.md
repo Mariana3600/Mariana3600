@@ -1,49 +1,52 @@
 
 # Mariana Larsen
 
-### Bioprocess Engineering & Data Analytics
+### Bioprocess Engineering & Process Development
 
-Biological Engineering graduate | Process Modelling | Statistical Analysis | Bioprocess Optimisation
+Biology graduate | MSc in Biological Engineering | Bioprocess Engineering | Process Optimisation
 
 ---
 
 ## About Me
 
-I have a background in Biology and Biological Engineering, with an interest in bioprocess development, process optimisation and data-driven manufacturing.
+I have a background in Biology and a Master's degree in Biological Engineering, with an interest in biopharmaceutical manufacturing, bioprocess development and process optimisation.
+
+I am particularly interested in understanding how biological processes operate at different scales, how process conditions influence performance, and how engineering principles can be applied to improve manufacturing processes.
 
 My technical interests include:
-- Bioprocess modelling and simulation
-- Statistical process control
-- Process data analysis
-- Downstream processing
-- Design of Experiments
+
+- Upstream and downstream processing
+- Bioreactor engineering and scale-up
+- Process development and optimisation
+- Process modelling and simulation
+- Manufacturing Science & Technology (MSAT)
+- Technology transfer and process troubleshooting
 
 ## Technical Skills
 
-- **Programming:** Python, R, SQL, MATLAB
+- **Process Engineering:** Mass balances, extraction and separation processes
 - **Process Modelling:** SuperPro Designer
-- **Data Analysis:** Statistical analysis, SPC, data visualisation
-- **Process Engineering:** Mass balances, extraction and separation
+- **Analytical Techniques:** HPLC-DAD, UV-Vis
+- **Programming & Data Tools:** Python, R, SQL, MATLAB, Excel
 
-## Featured Projects
+## Selected Projects
 
-### 1. Bioprocess Batch Monitoring
-Batch monitoring, statistical process control and Power BI dashboard.
+### 1. Bioreactor Yield Analysis
 
-[View project](LINK_TO_REPOSITORY)
+Exploratory analysis of simulated bioreactor batch data to investigate associations between operating conditions and process yield.
 
-### 2. Downstream Process Optimisation
-Process modelling, mass balances and process economics using SuperPro Designer.
+**Tools:** Microsoft Excel, statistical analysis
 
 [View project](LINK_TO_REPOSITORY)
 
-### 3. Design of Experiments
-Statistical experimental design and process optimisation using Python.
+## Areas of Development
 
-[View project](LINK_TO_REPOSITORY)
+- Bioreactor Engineering & Scale-up
+- Downstream Process Design
+- Process Development and Manufacturing Support
 
 ---
 
 ## Contact
 
-[LinkedIn](YOUR_LINKEDIN_URL) | [Email](mailto:YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/mariana-larsen-725535239/) | [Email](mailto:Mariana.Duarte42Larsen@gmail.com)
