@@ -37,7 +37,7 @@ Exploratory analysis of simulated bioreactor batch data to investigate associati
 
 **Tools:** Microsoft Excel, statistical analysis
 
-[View project](LINK_TO_REPOSITORY)
+[View project](https://github.com/Mariana3600/bioreactor-yield-analysis)
 
 
 ### 2. rHSA Purification – Mass and Energy Balances
