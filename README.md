@@ -39,6 +39,21 @@ Exploratory analysis of simulated bioreactor batch data to investigate associati
 
 [View project](LINK_TO_REPOSITORY)
 
+
+### 2. rHSA Purification – Mass and Energy Balances
+
+Engineering analysis of a recombinant human serum albumin (rHSA) purification process, covering downstream processing operations and overall process requirements.
+
+- Developed mass and energy balances across the main purification operations.
+- Estimated raw material, buffer and utility requirements.
+- Analysed process operations, including centrifugation, ultrafiltration, diafiltration and chromatography.
+- Developed an operating schedule diagram.
+
+**Areas:** Downstream Processing, Process Engineering, Mass & Energy Balances
+
+[View project](https://github.com/Mariana3600/Downstream-process-optimisation)
+
+
 ## Areas of Development
 
 - Bioreactor Engineering & Scale-up
