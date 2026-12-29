@@ -54,13 +54,6 @@ Engineering analysis of a recombinant human serum albumin (rHSA) purification pr
 [View project](https://github.com/Mariana3600/Downstream-process-optimisation)
 
 
-## Areas of Development
-
-- Bioreactor Engineering & Scale-up
-- Downstream Process Design
-- Process Development and Manufacturing Support
-
-
 3. Slitherlink Puzzle Solver
 
 Pair project for an Artificial Intelligence course at Instituto Superior Técnico: a Python program that solves Slitherlink logic puzzles.
@@ -72,6 +65,13 @@ Pair project for an Artificial Intelligence course at Instituto Superior Técnic
 Tools: Python
 
 [View project](https://github.com/Mariana3600/slitherlink-solver)
+
+
+## Areas of Development
+
+- Bioreactor Engineering & Scale-up
+- Downstream Process Design
+- Process Development and Manufacturing Support
 
 ---
 
