@@ -54,7 +54,7 @@ Engineering analysis of a recombinant human serum albumin (rHSA) purification pr
 [View project](https://github.com/Mariana3600/Downstream-process-optimisation)
 
 
-3. Slitherlink Puzzle Solver
+### 3. Slitherlink Puzzle Solver
 
 Pair project for an Artificial Intelligence course at Instituto Superior Técnico: a Python program that solves Slitherlink logic puzzles.
 
