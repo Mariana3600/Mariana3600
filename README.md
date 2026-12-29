@@ -60,6 +60,19 @@ Engineering analysis of a recombinant human serum albumin (rHSA) purification pr
 - Downstream Process Design
 - Process Development and Manufacturing Support
 
+
+3. Slitherlink Puzzle Solver
+
+Pair project for an Artificial Intelligence course at Instituto Superior Técnico: a Python program that solves Slitherlink logic puzzles.
+
+* Modelled the puzzle as a search problem solved with depth-first search.
+* Implemented constraint propagation to deduce forced moves and discard invalid solutions early.
+* Used a heuristic to prioritise the most constrained decisions.
+
+Tools: Python
+
+[View project](https://github.com/Mariana3600/slitherlink-solver)
+
 ---
 
 ## Contact
